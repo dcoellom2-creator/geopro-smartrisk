@@ -48,3 +48,9 @@ GeoPro.ec es la presentación pública. GeoPro Control es la gestión interna. E
 
 - [GitHub Docs · Issues](https://docs.github.com/en/issues/tracking-your-work-with-issues)
 - UNDRR (2015), Marco de Sendai, prioridades 1 y 2.
+
+## Actualización del 15 de diciembre de 2026
+
+La cabina incorpora una sección Ecosistema y proyectos con cinco líneas operativas: consultoría y gestión territorial, emergencias y MATPEL, formación y comunicación, automatización y SIG, gestión comercial y administración. Se preservan los ocho módulos técnicos. Las líneas agrupan tareas locales mediante prefijos estables y permiten navegar al control operativo. Hito 03: cabina implementada con persistencia local; acceso central y sincronización pendientes. El registro Google sigue siendo un destino separado y sujeto a permisos.
+
+Los datos de cartera, clientes, entregas y evidencias privadas deben importarse desde un respaldo local autorizado; no forman parte de este repositorio público. La importación conserva identificadores ya existentes. No se considera validada la integración automática ni se publica un porcentaje global sin criterios de aceptación.
